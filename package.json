@@ -19,8 +19,8 @@
   "dependencies": {
     "@ai-sdk/google": "^2.0.31",
     "@ai-sdk/openai": "^2.0.46",
-    "@assistant-ui/react": "^0.11.28",
-    "@assistant-ui/react-ai-sdk": "^1.1.9",
+    "@assistant-ui/react": "0.11.58",
+    "@assistant-ui/react-ai-sdk": "1.1.9",
     "@assistant-ui/react-markdown": "^0.11.1",
     "@radix-ui/react-avatar": "^1.1.10",
     "@radix-ui/react-dialog": "^1.1.15",
@@ -44,15 +44,17 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
-    "@tailwindcss/postcss": "^4",
+    "@tailwindcss/postcss": "^4.1.18",
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "autoprefixer": "^10.4.24",
     "eslint": "^9",
     "eslint-config-next": "15.5.4",
+    "postcss": "^8.5.6",
     "prettier": "^3.6.2",
     "prettier-plugin-tailwindcss": "^0.6.14",
-    "tailwindcss": "^4",
+    "tailwindcss": "^4.1.18",
     "typescript": "^5"
   }
 }
